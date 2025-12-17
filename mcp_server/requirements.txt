@@ -1,0 +1,9 @@
+# MCP Server dependencies
+mcp>=1.0.0
+
+# Data handling
+msgpack==1.1.2
+
+# The curvature library itself should be installed separately:
+# cd /Users/georgesmith-sweeper/Documents/Programming/curvature
+# pip install -e .

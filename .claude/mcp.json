@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "curvature": {
+      "command": "mcp_server/venv/bin/python",
+      "args": [
+        "-m",
+        "mcp_server.server"
+      ],
+      "env": {
+        "PYTHONPATH": "."
+      }
+    }
+  }
+}

@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.egg-info/
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg
+
+# Virtual environments
+venv/
+mcp_server/venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Data files (can be very large)
+*.msgpack
+*.osm
+*.osm.pbf
+*.osm.bz2
+*.kml
+*.kmz
+*.geojson
+
+# Logs
+*.log
+
+# Local configuration (if any secrets)
+.env
+.env.local
+config.local.json
+.claude/settings.local.json
